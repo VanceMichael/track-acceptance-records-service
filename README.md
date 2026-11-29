@@ -14,6 +14,8 @@
 - `handbacks` 包含 `id`, `assignment`, `from`, `to`, `kind`, `at`。
 - `limits` 包含 `id`, `defect`, `authority`, `from`, `to`, `requestedAt`, `kind`。
 
+对照区段端点采用相同精度，同一条对照行写明换算前后等长的有效区段，例如 AL1。规范没有给定的旧区间保留原位置与待核标记。limits 是复核席独立发出的限制与解除事实。
+
 ## 使用资料
 
 使用 Node.js 22.23.4。读取资料及检查关联只用 Node.js 自带模块。

@@ -177,6 +177,14 @@
       "to": 430,
       "kind": "crewAccepted",
       "at": 41
+    },
+    {
+      "id": "H3",
+      "assignment": "A1",
+      "from": 285,
+      "to": 299,
+      "kind": "conditionalIssued",
+      "at": 42
     }
   ],
   "limits": [
