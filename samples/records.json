@@ -1,0 +1,211 @@
+{
+  "alignments": [
+    {
+      "id": "AL1",
+      "track": "A",
+      "version": "r1",
+      "from": 0,
+      "to": 300,
+      "newVersion": "r2",
+      "newFrom": 20,
+      "newTo": 320
+    },
+    {
+      "id": "AL2",
+      "track": "A",
+      "version": "r1",
+      "from": 320,
+      "to": 500,
+      "newVersion": "r2",
+      "newFrom": 330,
+      "newTo": 510
+    },
+    {
+      "id": "AL3",
+      "track": "B",
+      "version": "r1",
+      "from": 0,
+      "to": 500,
+      "newVersion": "r2",
+      "newFrom": 0,
+      "newTo": 500
+    }
+  ],
+  "assignments": [
+    {
+      "id": "A1",
+      "track": "A",
+      "version": "r1",
+      "from": 100,
+      "to": 370,
+      "team": "队甲",
+      "shift": "early"
+    },
+    {
+      "id": "A2",
+      "track": "A",
+      "version": "r2",
+      "from": 300,
+      "to": 540,
+      "team": "队乙",
+      "shift": "late"
+    },
+    {
+      "id": "A3",
+      "track": "B",
+      "version": "r2",
+      "from": 100,
+      "to": 370,
+      "team": "队丙",
+      "shift": "late"
+    }
+  ],
+  "patrols": [
+    {
+      "id": "P1",
+      "assignment": "A1",
+      "from": 100,
+      "to": 290,
+      "at": 16,
+      "received": 17
+    },
+    {
+      "id": "P2",
+      "assignment": "A2",
+      "from": 310,
+      "to": 430,
+      "at": 33,
+      "received": 34
+    },
+    {
+      "id": "P3",
+      "assignment": "A1",
+      "from": 284,
+      "to": 304,
+      "at": 28,
+      "received": 45
+    },
+    {
+      "id": "P4",
+      "assignment": "A3",
+      "from": 100,
+      "to": 370,
+      "at": 28,
+      "received": 30
+    }
+  ],
+  "defects": [
+    {
+      "id": "D1",
+      "patrol": "P1",
+      "from": 280,
+      "to": 286,
+      "tag": "接头标记",
+      "at": 16,
+      "received": 19
+    },
+    {
+      "id": "D2",
+      "patrol": "P2",
+      "from": 311,
+      "to": 323,
+      "tag": "接头标记",
+      "at": 33,
+      "received": 35
+    },
+    {
+      "id": "D3",
+      "patrol": "P3",
+      "from": 297,
+      "to": 303,
+      "tag": "缺失标记",
+      "at": 28,
+      "received": 50
+    },
+    {
+      "id": "D4",
+      "patrol": "P4",
+      "from": 281,
+      "to": 285,
+      "tag": "缺失标记",
+      "at": 28,
+      "received": 33
+    }
+  ],
+  "repairs": [
+    {
+      "id": "R1",
+      "defect": "D1",
+      "from": 280,
+      "to": 283,
+      "contractor": "工程甲",
+      "kind": "certified",
+      "at": 27
+    },
+    {
+      "id": "R2",
+      "defect": "D1",
+      "from": 283,
+      "to": 286,
+      "contractor": "工程甲",
+      "kind": "unverified",
+      "at": 29
+    },
+    {
+      "id": "R3",
+      "defect": "D2",
+      "from": 311,
+      "to": 323,
+      "contractor": "工程乙",
+      "kind": "certified",
+      "at": 39
+    }
+  ],
+  "handbacks": [
+    {
+      "id": "H1",
+      "assignment": "A1",
+      "from": 100,
+      "to": 290,
+      "kind": "reported",
+      "at": 40
+    },
+    {
+      "id": "H2",
+      "assignment": "A2",
+      "from": 310,
+      "to": 430,
+      "kind": "crewAccepted",
+      "at": 41
+    }
+  ],
+  "limits": [
+    {
+      "id": "L1",
+      "defect": "D1",
+      "authority": "养护复核席",
+      "from": 277,
+      "to": 291,
+      "requestedAt": 20,
+      "kind": "active"
+    },
+    {
+      "id": "L2",
+      "defect": "D2",
+      "authority": "养护复核席",
+      "from": 310,
+      "to": 326,
+      "requestedAt": 37,
+      "kind": "active"
+    },
+    {
+      "id": "L3",
+      "defect": "D2",
+      "authority": "养护复核席",
+      "from": 310,
+      "to": 326,
+      "requestedAt": 44,
+      "kind": "cleared"
+    }
+  ]
+}

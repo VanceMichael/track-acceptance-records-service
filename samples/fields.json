@@ -1,0 +1,64 @@
+{
+  "alignments": {
+    "id": "text",
+    "track": "text",
+    "version": "text",
+    "from": "int",
+    "to": "int",
+    "newVersion": "text",
+    "newFrom": "int",
+    "newTo": "int"
+  },
+  "assignments": {
+    "id": "text",
+    "track": "text",
+    "version": "text",
+    "from": "int",
+    "to": "int",
+    "team": "text",
+    "shift": "text"
+  },
+  "patrols": {
+    "id": "text",
+    "assignment": "@assignments",
+    "from": "int",
+    "to": "int",
+    "at": "int",
+    "received": "int"
+  },
+  "defects": {
+    "id": "text",
+    "patrol": "@patrols",
+    "from": "int",
+    "to": "int",
+    "tag": "text",
+    "at": "int",
+    "received": "int"
+  },
+  "repairs": {
+    "id": "text",
+    "defect": "@defects",
+    "from": "int",
+    "to": "int",
+    "contractor": "text",
+    "kind": "text",
+    "at": "int"
+  },
+  "handbacks": {
+    "id": "text",
+    "assignment": "@assignments",
+    "from": "int",
+    "to": "int",
+    "kind": "text",
+    "at": "int"
+  },
+  "limits": {
+    "id": "text",
+    "defect": "@defects",
+    "authority": "text",
+    "from": "int",
+    "to": "int",
+    "requestedAt": "int",
+    "kind": "text"
+  }
+}
