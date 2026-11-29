@@ -39,7 +39,8 @@
       "from": 100,
       "to": 370,
       "team": "队甲",
-      "shift": "early"
+      "shift": "early",
+      "line": "演练一线"
     },
     {
       "id": "A2",
@@ -48,7 +49,8 @@
       "from": 300,
       "to": 540,
       "team": "队乙",
-      "shift": "late"
+      "shift": "late",
+      "line": "演练一线"
     },
     {
       "id": "A3",
@@ -57,7 +59,8 @@
       "from": 100,
       "to": 370,
       "team": "队丙",
-      "shift": "late"
+      "shift": "late",
+      "line": "演练一线"
     }
   ],
   "patrols": [
@@ -65,7 +68,7 @@
       "id": "P1",
       "assignment": "A1",
       "from": 100,
-      "to": 290,
+      "to": 299,
       "at": 16,
       "received": 17
     },
@@ -130,6 +133,15 @@
       "tag": "缺失标记",
       "at": 28,
       "received": 33
+    },
+    {
+      "id": "D5",
+      "patrol": "P3",
+      "from": 285,
+      "to": 286,
+      "tag": "复拍标记",
+      "at": 28,
+      "received": 51
     }
   ],
   "repairs": [
@@ -193,7 +205,7 @@
       "defect": "D1",
       "authority": "养护复核席",
       "from": 277,
-      "to": 291,
+      "to": 290,
       "requestedAt": 20,
       "kind": "active",
       "prior": null
@@ -217,6 +229,16 @@
       "requestedAt": 44,
       "kind": "cleared",
       "prior": "L2"
+    },
+    {
+      "id": "L4",
+      "defect": "D1",
+      "authority": "养护复核席",
+      "from": 277,
+      "to": 283,
+      "requestedAt": 29,
+      "kind": "cleared",
+      "prior": "L1"
     }
   ],
   "defect_links": [
@@ -235,6 +257,14 @@
       "observer": "复核员乙",
       "at": 39,
       "kind": "different"
+    },
+    {
+      "id": "DL3",
+      "left": "D1",
+      "right": "D5",
+      "observer": "复核员甲",
+      "at": 53,
+      "kind": "same"
     }
   ]
 }

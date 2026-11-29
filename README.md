@@ -17,6 +17,8 @@
 
 patrols 和 defects 的 received 是送达分钟。limits 来自养护复核席，cleared 引用之前 active 的限制号并可只覆盖部分米标。handbacks.issued 是已签出的交工回执，crewAccepted 是接班确认。
 
+limits 中 authority 对应发出限制或核准解除的人，修缮单位的 repairs 不能代签。
+
 ## 使用资料
 
 使用 Node.js 22.23.4。读取资料及检查关联只用 Node.js 自带模块。

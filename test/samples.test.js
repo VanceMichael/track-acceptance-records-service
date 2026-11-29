@@ -31,4 +31,7 @@ test('关联样本保留来源范围和实际发生顺序', () => {
   assert.ok(row('defects','D3').received > row('handbacks','H3').at)
   assert.equal(row('limits','L3').prior,'L2')
   assert.ok(row('limits','L3').to < row('limits','L2').to)
+  assert.ok(row('handbacks','H3').to <= row('patrols','P1').to)
+  assert.ok(row('handbacks','H3').from > row('limits','L1').to)
+  assert.equal(row('defect_links','DL3').right,'D5')
 })

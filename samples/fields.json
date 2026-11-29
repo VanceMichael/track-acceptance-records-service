@@ -16,7 +16,8 @@
     "from": "int",
     "to": "int",
     "team": "text",
-    "shift": "text"
+    "shift": "text",
+    "line": "text"
   },
   "patrols": {
     "id": "text",
