@@ -35,3 +35,16 @@ test('关联样本保留来源范围和实际发生顺序', () => {
   assert.ok(row('handbacks','H3').from > row('limits','L1').to)
   assert.equal(row('defect_links','DL3').right,'D5')
 })
+
+test('迟报缺陷跨越里程对照终点，旧签发和换版接班各有实据', () => {
+  const alignment = row('alignments', 'AL1')
+  const next = row('alignments', 'AL2')
+  const defect = row('defects', 'D3')
+  const issued = row('handbacks', 'H3')
+  const accepted = row('handbacks', 'H2')
+  assert.ok(defect.from < issued.to && issued.to < alignment.to)
+  assert.ok(alignment.to < defect.to && defect.to < next.from)
+  const mappedStart = alignment.newFrom + defect.from - alignment.from
+  assert.ok(accepted.from <= mappedStart && alignment.newTo <= accepted.to)
+  assert.ok(issued.at < defect.received && accepted.at < defect.received)
+})
