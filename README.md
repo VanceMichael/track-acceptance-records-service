@@ -2,9 +2,9 @@
 
 ## 数据约定
 
-里程用闭开整数米区间，编号按线路及轨道分别解释。里程版换算表只覆盖列出的区间，长度不保证等值。巡查现场、维修单位与复核席独立上报。from 与 to 使用记录所属版本的米数。
+所有区间均为整数米且含左端。assignments 以线路、股道及里程版定位，以下合成资料使用单条线路。alignments 各行给出两版对应的等长区间，未给出对照的米标保留原版。defect_links 是现场人员对两条观察是否同一实体的确认原件。
 
-资料为本地合成记录。表与表通过各自辖域的标识关联，缺失值用 JSON `null` 表示。字段字典里的 `int` 表示整数，`text` 表示字符串，`@表名` 表示引用对应表的一条记录。
+资料为本地合成记录。JSON 中的 null 表示该来源未给出字段值。字段字典中的 `int` 是整数，`text` 是字符串，`@表名` 是对相应表记录号的引用。
 
 - `alignments` 包含 `id`, `track`, `version`, `from`, `to`, `newVersion`, `newFrom`, `newTo`。
 - `assignments` 包含 `id`, `track`, `version`, `from`, `to`, `team`, `shift`。
@@ -12,9 +12,10 @@
 - `defects` 包含 `id`, `patrol`, `from`, `to`, `tag`, `at`, `received`。
 - `repairs` 包含 `id`, `defect`, `from`, `to`, `contractor`, `kind`, `at`。
 - `handbacks` 包含 `id`, `assignment`, `from`, `to`, `kind`, `at`。
-- `limits` 包含 `id`, `defect`, `authority`, `from`, `to`, `requestedAt`, `kind`。
+- `limits` 包含 `id`, `defect`, `authority`, `from`, `to`, `requestedAt`, `kind`, `prior`。
+- `defect_links` 包含 `id`, `left`, `right`, `observer`, `at`, `kind`。
 
-对照区段端点采用相同精度，同一条对照行写明换算前后等长的有效区段，例如 AL1。规范没有给定的旧区间保留原位置与待核标记。limits 是复核席独立发出的限制与解除事实。
+patrols 和 defects 的 received 是送达分钟。limits 来自养护复核席，cleared 引用之前 active 的限制号并可只覆盖部分米标。handbacks.issued 是已签出的交工回执，crewAccepted 是接班确认。
 
 ## 使用资料
 

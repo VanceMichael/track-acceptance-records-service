@@ -181,9 +181,9 @@
     {
       "id": "H3",
       "assignment": "A1",
-      "from": 285,
+      "from": 292,
       "to": 299,
-      "kind": "conditionalIssued",
+      "kind": "issued",
       "at": 42
     }
   ],
@@ -195,7 +195,8 @@
       "from": 277,
       "to": 291,
       "requestedAt": 20,
-      "kind": "active"
+      "kind": "active",
+      "prior": null
     },
     {
       "id": "L2",
@@ -204,16 +205,36 @@
       "from": 310,
       "to": 326,
       "requestedAt": 37,
-      "kind": "active"
+      "kind": "active",
+      "prior": null
     },
     {
       "id": "L3",
       "defect": "D2",
       "authority": "养护复核席",
       "from": 310,
-      "to": 326,
+      "to": 315,
       "requestedAt": 44,
-      "kind": "cleared"
+      "kind": "cleared",
+      "prior": "L2"
+    }
+  ],
+  "defect_links": [
+    {
+      "id": "DL1",
+      "left": "D1",
+      "right": "D2",
+      "observer": "复核员甲",
+      "at": 38,
+      "kind": "different"
+    },
+    {
+      "id": "DL2",
+      "left": "D1",
+      "right": "D4",
+      "observer": "复核员乙",
+      "at": 39,
+      "kind": "different"
     }
   ]
 }

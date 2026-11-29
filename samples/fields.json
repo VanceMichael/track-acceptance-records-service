@@ -59,6 +59,15 @@
     "from": "int",
     "to": "int",
     "requestedAt": "int",
+    "kind": "text",
+    "prior": "@limits"
+  },
+  "defect_links": {
+    "id": "text",
+    "left": "@defects",
+    "right": "@defects",
+    "observer": "text",
+    "at": "int",
     "kind": "text"
   }
 }
